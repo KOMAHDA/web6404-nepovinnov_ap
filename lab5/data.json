@@ -1,0 +1,42 @@
+{
+  "/suits": {
+    "get": {
+      "data": [
+        {
+          "id": 1,
+          "name": "Костюм-двойка темно-синий",
+          "material": "100% шерсть Super 120s",
+          "productionDays": 14,
+          "price": 45000
+        },
+        {
+          "id": 2,
+          "name": "Серый костюм в клетку (Prince of Wales)",
+          "material": "Шерсть с добавлением кашемира",
+          "productionDays": 18,
+          "price": 52000
+        },
+        {
+          "id": 3,
+          "name": "Костюм-тройка (с жилетом)",
+          "material": "Камвольная шерсть Super 130s",
+          "productionDays": 21,
+          "price": 62000
+        },
+        {
+          "id": 4,
+          "name": "Смокинг вечерний с атласными лацканами",
+          "material": "Шерсть Super 150s + шелк",
+          "productionDays": 25,
+          "price": 75000
+        }
+      ]
+    }
+  },
+  "/appointments": {
+    "post": {
+      "success": true,
+      "message": "Заявка на примерку успешно отправлена."
+    }
+  }
+}
